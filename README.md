@@ -3,7 +3,7 @@
   <img src="ecodex-logo-horizontal.png" alt="ecodex" width="220" />
   <br /><br />
   <h1 align="center"><b>Ryan Alves</b></h1>
-  <p align="center"><b>Estudante do 6º período de Engenharia de Software | Co-fundador na ecodex</b></p>
+  <p align="center"><b>Estudante do 7º período de Engenharia de Software | Co-fundador na ecodex</b></p>
   <p align="center">
     <a href="https://www.linkedin.com/in/ryan-lima7">
       <img src="https://img.shields.io/badge/LinkedIn-A3FF12?style=for-the-badge&logo=linkedin&logoColor=080C0B&labelColor=A3FF12" alt="LinkedIn" />
